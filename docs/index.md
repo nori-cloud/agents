@@ -19,7 +19,8 @@ Merge this into `~/.config/opencode/opencode.json`:
 }
 ```
 
-Browse the [skill catalog](skills.md). Maintenance rules are in the
+Browse the [skill catalog](skills.md). Connect MCP servers:
+[Fastmail](mcp/fastmail.md) and [Temporal](mcp/temporal.md). Maintenance rules are in the
 [repository guidance](../AGENTS.md).
 
 ## Is there any external references to this documentation?
