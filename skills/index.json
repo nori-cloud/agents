@@ -24,6 +24,11 @@
       "name": "markdown-documentation",
       "version": "0.1.1",
       "files": ["SKILL.md"]
+    },
+    {
+      "name": "set-up-docs",
+      "version": "0.1.0",
+      "files": ["SKILL.md"]
     }
   ]
 }

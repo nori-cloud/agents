@@ -18,6 +18,7 @@ mentioning it as `@<name>` in a prompt, or let the agent pick it from its descri
 | [`herdr`](../skills/herdr/SKILL.md) | Control Herdr panes, tabs, workspaces, and other agents. Only when Herdr is mentioned. |
 | [`make-pr`](../skills/make-pr/SKILL.md) | Write concise pull request descriptions readable in under three minutes. |
 | [`markdown-documentation`](../skills/markdown-documentation/SKILL.md) | Apply the documentation style and layouts when creating or editing Markdown. |
+| [`set-up-docs`](../skills/set-up-docs/SKILL.md) | Structure a repository's `docs/` folder so Outpost can publish it. Defines the docs standard. |
 
 ## How do I add or change a skill?
 
