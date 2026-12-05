@@ -47,6 +47,7 @@
 ## General Coding Practice
 
 - Check `package.json` or the repo lock file to understand which package manager to use
+- When creating an app, use the framework's official project generator with the repository's package manager. Do not scaffold manually unless the user asks.
 - DO NOT write new dependencies directly into `pacakge.json`, always use package manager to manage dependencies
 - Follow the DRY principle: keep each piece of information in one authoritative place and avoid duplicating logic, configuration, or documentation.
 - Prefer self-documenting code with clear names and simple structure over comments that explain what the code already says.
