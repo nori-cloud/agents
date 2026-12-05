@@ -77,7 +77,7 @@ Outpost owns where each repository appears. Register it by adding an entry to
 `apps/outpost/src/module/docs/sources/sources.json` with these fields:
 
 - `title`: required section name in the sidebar, such as `Actions`.
-- `mount`: lowercase kebab-case path, such as `projects/actions`.
+- `mount`: lowercase kebab-case path, such as `projects/actions`, or `.` to mount at the site root.
 - `local`: the repository's `docs/` folder on your machine, used when `USE_LOCAL_DOCS` is on.
 - `remote.repo`: `owner/name`, such as `nori-cloud/actions`.
 - `remote.ref`: branch, defaults to `main`.
