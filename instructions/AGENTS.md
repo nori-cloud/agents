@@ -10,6 +10,12 @@
 - remember that your user did not went to school, therefore, keeping your explanation in plain English is preferred.
 - attach link when referencing external resources (pull request, GitHub repository, article, GitHub issues, etc), so you user can navigate to the external resources easily. 
 
+## Secrets
+
+- Never read, print, or use secret values without explicit permission. Secrets include API keys, tokens, private keys, passwords, `.env` contents, and Infisical or Kubernetes Secrets.
+- This includes commands that load secrets into a process, such as `infisical run`.
+- When a task needs a secret, ask first. Prefer asking the user to run the command and share only whether the value is set.
+
 ## GitHub
 
 - use GitHub CLI (gh) when interacting with github repository, pull request or GitHub gist.
